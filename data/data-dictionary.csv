@@ -1,0 +1,10 @@
+field,unit,description
+east_m,m,Eastward receiver offset from the local origin rounded to the nearest metre
+north_m,m,Northward receiver offset from the local origin rounded to the nearest metre
+site_id,,Release-specific pseudonym for the observed base station
+sector_id,,Release-specific pseudonym for the observed sector
+band,,5G NR band identifier (n28 or n41 or n78)
+rsrp_dbm,dBm,SSB reference signal received power
+rsrq_db,dB,SSB reference signal received quality
+sinr_db,dB,SSB signal-to-interference-plus-noise ratio
+rssi_dbm,dBm,SSB received signal strength indicator

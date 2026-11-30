@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102822">
+  <meta name="description" content="MoRE at ACM MobiCom 2026. Explore Shenzhen's 5G radio field, watch the digital twin, and download 6,439 measured records from Pingshan.">
+  <meta name="citation_title" content="City-Scale Radiance-Field Reconstruction via Mixture of Radio Experts">
+  <meta name="citation_author" content="Wang, Shen"><meta name="citation_author" content="Wang, Guosheng"><meta name="citation_author" content="Dai, Donghui"><meta name="citation_author" content="Yang, Lei">
+  <meta name="citation_conference_title" content="ACM MobiCom 2026"><meta name="citation_date" content="2026/10/26"><meta name="citation_doi" content="10.1145/3795866.3796691">
+  <meta name="citation_pdf_url" content="https://dl.acm.org/doi/pdf/10.1145/3795866.3796691">
+  <meta property="og:type" content="website"><meta property="og:title" content="MoRE | Mixture of Radio Experts">
+  <meta property="og:description" content="A city-scale 5G radio field. A 66-second tour of Shenzhen. A public measurement set from Pingshan. ACM MobiCom 2026.">
+  <meta property="og:url" content="https://shenwang2001.github.io/MoRE/"><meta property="og:image" content="https://shenwang2001.github.io/MoRE/assets/images/cell-experts.jpg">
+  <link rel="canonical" href="https://shenwang2001.github.io/MoRE/"><link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/images/cell-experts.jpg" as="image" fetchpriority="high">
+  <title>MoRE | Mixture of Radio Experts | ACM MobiCom 2026</title>
+  <link rel="stylesheet" href="styles.css"><script type="module" src="app.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="#top" aria-label="MoRE home"><img src="assets/mark.svg" width="34" height="34" alt=""><b>MoRE</b></a>
+    <nav id="nav" aria-label="Main navigation"><a href="#visuals">Field views</a><a href="#film">Demo</a><a href="#research">Research</a><a href="#dataset">Dataset</a><a href="#citation">Cite</a></nav>
+    <a class="repo" href="https://github.com/shenwang2001/MoRE"><svg class="ico"><use href="assets/icons.svg#GitFork"/></svg><span>GitHub</span><svg class="ico sm"><use href="assets/icons.svg#ArrowUpRight"/></svg></a>
+    <button id="menu" class="icon-btn menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><svg class="ico"><use href="assets/icons.svg#Menu"/></svg></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <img id="hero-img" class="hero-img" src="assets/images/cell-experts.jpg" alt="Three-dimensional Shenzhen buildings colored by local cell experts on a hexagonal grid" fetchpriority="high">
+    <div class="hero-scrim"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <div class="venue"><span class="light"></span>ACM MobiCom 2026 <i></i> Austin, Texas</div>
+        <h1 id="hero-title">Mo<span>RE</span></h1>
+        <p class="paper-title">City-Scale Radiance-Field Reconstruction via Mixture of Radio Experts</p>
+        <p class="authors"><a href="https://shenwang2001.github.io/">Shen Wang</a><a href="https://moonriver0922.github.io/">Guosheng Wang</a><a href="https://donghui-dai.github.io/">Donghui Dai</a><a href="https://www4.comp.polyu.edu.hk/~csyanglei/">Lei Yang</a></p>
+        <p class="affiliation">Department of Computing, The Hong Kong Polytechnic University</p>
+        <div class="actions"><a class="action primary" href="#film"><svg class="ico"><use href="assets/icons.svg#Play"/></svg>Watch demo</a><a class="action ghost" href="https://doi.org/10.1145/3795866.3796691"><svg class="ico"><use href="assets/icons.svg#FileText"/></svg>Paper<svg class="ico sm"><use href="assets/icons.svg#ArrowUpRight"/></svg></a><a class="action dataset-shortcut" href="#dataset"><svg class="ico"><use href="assets/icons.svg#Database"/></svg>Dataset</a></div>
+      </div>
+      <div class="hero-base">
+        <span class="scene-title"><span class="crossmark">+</span><span id="scene-caption">Shenzhen / Cell experts</span></span>
+        <div class="scene-picker" role="group" aria-label="Hero scene">
+          <button type="button" data-scene="0" aria-label="Scene 1: cell experts" title="Cell experts" aria-pressed="true">01</button>
+          <button type="button" data-scene="1" aria-label="Scene 2: street-level field" title="Street-level field" aria-pressed="false">02</button>
+          <button type="button" data-scene="2" aria-label="Scene 3: city coverage" title="City coverage" aria-pressed="false">03</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="stats-band" aria-label="City-wide study reported in the conference paper">
+    <div class="wrap stats">
+      <div><span>7.07<span class="unit">M</span></span><small>5G measurements</small></div>
+      <div><span>1,900 <span class="unit">km&sup2;</span></span><small>Surveyed in Shenzhen</small></div>
+      <div><span>13,602</span><small>Base stations</small></div>
+      <div><span>0.28<span class="unit">%</span></span><small>Parameters active per inference</small></div>
+    </div>
+  </section>
+  <section class="section wrap" id="visuals" aria-labelledby="views-title">
+    <div class="section-head">
+      <div><p class="kicker"><span>01</span> Field views</p><h2 id="views-title">A radio field at street level.</h2></div>
+      <p>Drive tests trace the 5G signal along Shenzhen's roads. MoRE uses those readings to reconstruct coverage between routes. Across the city, its median signal-power (RSRP) error is 15.96&nbsp;dB lower than that of NeRF&sup2;.</p>
+    </div>
+    <figure class="compare">
+      <div class="compare-frame" id="comparison">
+        <img class="cmp-photo" src="assets/images/futian-measured.jpg" loading="lazy" alt="Futian buildings with sparse measured street coverage">
+        <img class="cmp-photo pred" src="assets/images/futian-predicted.jpg" loading="lazy" alt="The same Futian view with predicted radio coverage extending along streets">
+        <span class="stamp cmp-left">Prediction</span><span class="stamp cmp-right">Measurements</span>
+        <span class="divider"><span><svg class="ico"><use href="assets/icons.svg#MoveHorizontal"/></svg></span></span>
+        <input type="range" id="compare-range" min="0" max="100" value="55" aria-label="Fraction of the scene showing the predicted field">
+      </div>
+      <figcaption><span><b>Futian, Shenzhen.</b> Measured routes and predicted coverage at the same viewpoint.</span><span class="meta"><svg class="ico sm"><use href="assets/icons.svg#MapPin"/></svg> Field comparison</span></figcaption>
+    </figure>
+  </section>
+  <section class="film-section" id="film" aria-labelledby="film-title">
+    <div class="wrap">
+      <p class="kicker"><span>02</span> Project film</p>
+      <div class="film-head"><h2 id="film-title">A digital radio twin of Shenzhen.</h2><span class="film-length"><svg class="ico"><use href="assets/icons.svg#Film"/></svg> 01:06</span></div>
+      <div class="film-grid">
+        <video id="demo" controls playsinline preload="none" poster="assets/images/film-poster.jpg" aria-label="A city-scale digital radio twin of Shenzhen, 66-second film">
+          <source src="assets/media/shenzhen-digital-twin.mp4" type="video/mp4">
+          <track kind="chapters" src="assets/media/chapters.vtt" srclang="en" label="Scenes">
+          <a href="assets/media/shenzhen-digital-twin.mp4">Download the film</a>
+        </video>
+        <div class="chapter-list"><h3>In the film</h3>
+          <button type="button" data-time="0"><span class="time">00:00</span><span>Across Shenzhen</span><svg class="ico sm"><use href="assets/icons.svg#Play"/></svg></button>
+          <button type="button" data-time="10"><span class="time">00:10</span><span>Inside a cell expert</span><svg class="ico sm"><use href="assets/icons.svg#Play"/></svg></button>
+          <button type="button" data-time="23"><span class="time">00:23</span><span>Futian, Shekou &amp; Luohu</span><svg class="ico sm"><use href="assets/icons.svg#Play"/></svg></button>
+          <button type="button" data-time="54"><span class="time">00:54</span><span>City-wide coverage</span><svg class="ico sm"><use href="assets/icons.svg#Play"/></svg></button>
+          <a class="text-link light-link" download href="assets/media/shenzhen-digital-twin.mp4"><svg class="ico sm"><use href="assets/icons.svg#Download"/></svg> Download MP4</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section wrap" id="research" aria-labelledby="research-title">
+    <div class="section-head">
+      <div><p class="kicker"><span>03</span> The research</p><h2 id="research-title">Inside MoRE.</h2></div>
+      <p>Nearby cell experts describe how the environment attenuates a signal. A shared radiance expert and a small set of routed experts model how it propagates from a base station in different directions.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Figures from the paper">
+      <button role="tab" id="tab-architecture" aria-controls="panel-architecture" aria-selected="true"><svg class="ico"><use href="assets/icons.svg#Waypoints"/></svg>Architecture</button>
+      <button role="tab" id="tab-city" aria-controls="panel-city" aria-selected="false" tabindex="-1"><svg class="ico"><use href="assets/icons.svg#Map"/></svg>City coverage</button>
+      <button role="tab" id="tab-accuracy" aria-controls="panel-accuracy" aria-selected="false" tabindex="-1"><svg class="ico"><use href="assets/icons.svg#Radio"/></svg>Accuracy</button>
+    </div>
+    <div id="panel-architecture" role="tabpanel" aria-labelledby="tab-architecture" class="paper-panel">
+      <figure><div class="plate"><img src="assets/images/architecture.png" loading="lazy" width="1900" height="503" alt="MoRE architecture connecting geographic cell experts and a routed mixture of radiance experts">
+        <a class="enlarge" href="assets/images/architecture.png" aria-label="Open full-size architecture figure" title="Full-size figure"><svg class="ico"><use href="assets/icons.svg#Expand"/></svg></a></div>
+        <figcaption><span><b>Two mixtures, one field.</b> Location selects nearby attenuation experts; the base station and viewing direction condition the radiance prediction.</span></figcaption></figure>
+    </div>
+    <div id="panel-city" role="tabpanel" aria-labelledby="tab-city" class="paper-panel" hidden>
+      <figure><div class="plate city"><img data-src="assets/images/city-twin.png" alt="Conference figure comparing measured Shenzhen coverage with two predicted operator coverage maps and nine district close-ups">
+        <a class="enlarge" href="assets/images/city-twin.png" aria-label="Open full-size city coverage figure" title="Full-size figure"><svg class="ico"><use href="assets/icons.svg#Expand"/></svg></a></div>
+        <figcaption><span><b>One city, nine close-ups.</b> The three maps compare measurements with the predicted coverage of China Mobile and China Telecom. Each district view covers 900 by 900 metres.</span></figcaption></figure>
+    </div>
+    <div id="panel-accuracy" role="tabpanel" aria-labelledby="tab-accuracy" class="paper-panel" hidden>
+      <div class="plots">
+        <a href="assets/images/rsrp.png"><img data-src="assets/images/rsrp.png" alt="Cumulative distribution of absolute RSRP error"><b>RSRP</b></a>
+        <a href="assets/images/rssi.png"><img data-src="assets/images/rssi.png" alt="Cumulative distribution of absolute RSSI error"><b>RSSI</b></a>
+        <a href="assets/images/sinr.png"><img data-src="assets/images/sinr.png" alt="Cumulative distribution of absolute SINR error"><b>SINR</b></a>
+        <a href="assets/images/rsrq.png"><img data-src="assets/images/rsrq.png" alt="Cumulative distribution of absolute RSRQ error"><b>RSRQ</b></a>
+      </div>
+      <p class="figure-note"><b>Median absolute error.</b> Against NeRF&sup2;, MoRE reduces median error by 15.96&nbsp;dB for RSRP, 7.76&nbsp;dB for RSSI, 4.91&nbsp;dB for SINR, and 0.64&nbsp;dB for RSRQ in the city-wide evaluation.</p>
+    </div>
+    <p class="source">Figures from Wang et al., <a href="https://doi.org/10.1145/3795866.3796691">ACM MobiCom 2026</a>.</p>
+  </section>
+  <section id="dataset" class="data-section" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="section-head"><div><p class="kicker"><span>04</span> Public dataset</p><h2 id="data-title">The Pingshan release.</h2></div>
+        <p>Explore 6,439 measured 5G records from one Shenzhen district. The release covers 22 base stations, 33 sectors, and three NR bands. Positions are relative receiver offsets in metres.</p></div>
+      <div class="data-layout">
+        <div class="map-layout"><div class="map-title"><h3>Receiver measurements</h3><span class="meta">Pingshan / Shenzhen</span></div>
+          <div class="map-box"><canvas id="plot" role="img" aria-label="Pingshan receiver positions colored by measured RSRP"></canvas>
+            <div class="map-fallback" id="plot-status" role="status">Loading measurements&hellip;</div></div>
+          <div class="map-key"><span>RSRP (dBm)</span><span class="swatch"></span><span>&minus;110 &nbsp; to &nbsp; &minus;55</span></div>
+        </div>
+        <div class="data-info">
+          <p class="small-label">Frequency band</p>
+          <div class="filters" role="group" aria-label="Filter measurements by NR band">
+            <button type="button" data-band="all" aria-pressed="true">All</button><button type="button" data-band="n28" aria-pressed="false">n28</button><button type="button" data-band="n41" aria-pressed="false">n41</button><button type="button" data-band="n78" aria-pressed="false">n78</button>
+          </div>
+          <dl class="data-numbers" aria-live="polite"><div><dt>Measurements</dt><dd id="row-count">6,439</dd></div><div><dt>Median RSRP</dt><dd id="median">&minus;84.84 <small>dBm</small></dd></div></dl>
+          <a class="action primary data-download" href="data/pingshan-measurements.zip" download><svg class="ico"><use href="assets/icons.svg#Download"/></svg>Download dataset <span>ZIP</span></a>
+          <p class="dataset-note">Includes the measurement CSV, a field dictionary, and data notes. Each record pairs a receiver position with a site, sector, band, and signal readings.</p>
+          <a class="text-link" href="https://github.com/shenwang2001/MoRE/blob/main/data/README.md">Read the data notes<svg class="ico sm"><use href="assets/icons.svg#ArrowUpRight"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="citation" class="section wrap cite-section" aria-labelledby="cite-title">
+    <div><p class="kicker"><span>05</span> Publication</p><h2 id="cite-title">Cite MoRE.</h2>
+      <p class="cite-venue">ACM MobiCom 2026<br>October 26&ndash;30 &middot; Austin, Texas</p>
+      <a class="text-link" href="https://doi.org/10.1145/3795866.3796691">ACM Digital Library<svg class="ico sm"><use href="assets/icons.svg#ArrowUpRight"/></svg></a></div>
+    <div class="bib"><div class="bib-top"><span>BibTeX</span><div><a class="icon-btn" href="citation.bib" download title="Download BibTeX" aria-label="Download BibTeX"><svg class="ico"><use href="assets/icons.svg#Download"/></svg></a><button type="button" class="icon-btn" id="copy" aria-label="Copy BibTeX" title="Copy BibTeX"><svg class="ico"><use href="assets/icons.svg#Copy"/></svg></button></div></div>
+      <pre id="bib"><code>@inproceedings{wang2026more,
+  author    = {Shen Wang and Guosheng Wang and Donghui Dai and Lei Yang},
+  title     = {City-Scale Radiance-Field Reconstruction via Mixture of Radio Experts},
+  booktitle = {Proceedings of the 32nd Annual International Conference on Mobile Computing and Networking},
+  series    = {MobiCom '26},
+  year      = {2026},
+  pages     = {312--328},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3795866.3796691}
+}</code></pre><span id="copy-status" class="visually-hidden" role="status"></span>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="#top"><img src="assets/mark.svg" width="30" height="30" alt=""><b>MoRE</b></a><span>ACM MobiCom 2026</span><a class="top-link" href="#top">Back to top <svg class="ico sm"><use href="assets/icons.svg#ArrowUp"/></svg></a></div></footer>
+</body>
+</html>
