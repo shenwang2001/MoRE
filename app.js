@@ -57,7 +57,6 @@ function showTab(tab) {
     const active = t === tab;
     t.setAttribute('aria-selected', String(active)); t.tabIndex = active ? 0 : -1;
     const panel = document.getElementById(t.getAttribute('aria-controls'));
-    if (active) all('img[data-src]', panel).forEach(img => { img.src = img.dataset.src; delete img.dataset.src; });
     panel.hidden = !active;
   }
 }
