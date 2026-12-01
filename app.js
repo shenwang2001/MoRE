@@ -33,26 +33,6 @@ sel('#compare-range').addEventListener('input', e => {
   sel('#comparison').style.setProperty('--pos', e.target.value + '%');
 });
 
-const video = sel('#demo'), chapters = all('[data-time]');
-let pendingSeek = null;
-function updateChapter() {
-  const selected = chapters.findLast(b => Number(b.dataset.time) <= video.currentTime);
-  chapters.forEach(b => b.setAttribute('aria-current', String(b === selected)));
-}
-function applySeek() {
-  if (pendingSeek !== null && video.readyState >= 1) {
-    video.currentTime = pendingSeek;
-    pendingSeek = null;
-  }
-}
-video.addEventListener('loadedmetadata', applySeek);
-video.addEventListener('timeupdate', updateChapter);
-chapters.forEach(b => b.addEventListener('click', () => {
-  pendingSeek = Number(b.dataset.time);
-  applySeek();
-  video.play().catch(() => video.focus());
-}));
-
 const tabs = all('[role=tab]');
 function showTab(tab) {
   for (const t of tabs) {
