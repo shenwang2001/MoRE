@@ -6,7 +6,7 @@
 
 Shen Wang, Guosheng Wang, Donghui Dai, and Lei Yang. ACM MobiCom 2026, pp. 312-328.
 
-The website includes the Shenzhen digital radio twin film, a measured/predicted street comparison, conference figures, and a Pingshan data explorer. The downloadable [measurements](data/pingshan-measurements.zip) and [data notes](data/README.md) cover one district. The paper reports a separate, city-wide evaluation.
+The website includes the Shenzhen digital radio twin film, a measured/predicted street comparison, conference figures, and a Pingshan data explorer. The downloadable [measurements](https://github.com/shenwang2001/MoRE/releases/download/pingshan-v1.0/pingshan-measurements.zip) and [data notes](data/README.md) cover one district. The paper reports a separate, city-wide evaluation.
 
 ## Preview
 

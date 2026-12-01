@@ -1,3 +1,5 @@
+"use strict";
+
 const sel = (selector, root = document) => root.querySelector(selector);
 const all = (selector, root = document) => [...root.querySelectorAll(selector)];
 const setIcon = (button, name) => sel('use', button).setAttribute('href', 'assets/icons.svg#' + name);
@@ -176,3 +178,27 @@ async function loadMeasurements(){
   selectBand(activeBand);sel('#plot-status').hidden=true;canvas.dataset.ready='true';
 }
 loadMeasurements().catch(()=>{sel('#plot-status').textContent='Plot unavailable. The CSV is in the dataset download.';});
+
+const datasetDownload = sel('.data-download'), downloadCount = sel('#download-count');
+async function refreshDownloadCount() {
+  try {
+    const response = await fetch(downloadCount.dataset.api, {
+      headers: {Accept: 'application/vnd.github+json'}, credentials: 'omit',
+      referrerPolicy: 'no-referrer', cache: 'no-store'
+    });
+    if (!response.ok) return;
+    const {download_count: n, browser_download_url: url} = await response.json();
+    if (url === datasetDownload.href && Number.isSafeInteger(n) && n >= 0) {
+      downloadCount.textContent = number.format(n) + (n === 1 ? ' download' : ' downloads');
+    }
+  } catch {
+    // Keep the release badge or the last count if the API is unavailable.
+  }
+}
+refreshDownloadCount();
+let downloadTimers = [];
+datasetDownload.addEventListener('click', () => {
+  downloadTimers.forEach(clearTimeout);
+  // Read the actual total after the transfer, then again after the public cache window.
+  downloadTimers = [4000, 65000].map(ms => setTimeout(refreshDownloadCount, ms));
+});
