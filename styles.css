@@ -66,6 +66,7 @@ h1 span{color:var(--accent)}
 .stats small{font-size:13px;color:#465848}
 .section,.film-section,.data-section{padding-block:74px}
 .section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.8fr);gap:65px;align-items:end;margin-bottom:28px}
+.section-head>div:only-child{grid-column:1/-1}
 .kicker{display:flex;gap:12px;align-items:center;color:#37614c;font-size:11px;font-weight:650;text-transform:uppercase;margin-bottom:11px}
 .kicker span{display:inline-block;border-right:1px solid currentColor;padding-right:12px}
 h2{font:500 48px/1.08 var(--serif);text-wrap:balance}
